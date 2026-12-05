@@ -9,6 +9,7 @@
 
 ## Skills
 
+- [`blender-anime-character`](skills/blender-anime-character/SKILL.md) 根据三视图制作可换装的 Blender 动漫角色，包含风格化人体底模、独立服装与柔和卡通着色流程。
 - `git-workflow`: 规范 branch、commit、PR、issue 和 tag。
 - `github-actions`: 规范 GitHub Actions CI、app、Tauri 2 和 Docker tag release，并为独立 Rust 项目及 TypeScript + Rust monorepo 提供隔离的 CI、Docker release、Compose 和 Pingap assets。
 - `changelog`: 只在 tag/release 前根据稳定 semver tag 间的最终变化整理 `CHANGELOG.md` 版本区块和 release notes。
