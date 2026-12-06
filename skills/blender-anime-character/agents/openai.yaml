@@ -1,4 +1,4 @@
 interface:
   display_name: "Blender 可换装动漫角色建模"
-  short_description: "按三视图精修动漫本体与皮肤，制作共用骨架的独立服装与柔和卡通材质"
+  short_description: "按三视图制作可换装动漫角色，精修本体、服装材质或已有角色的骨骼动画"
   default_prompt: "$blender-anime-character"
